@@ -42,6 +42,7 @@
 **** https://ykiko.me/en/index.xml                                   :cpp:
 **** https://danluu.com/atom.xml
 **** https://bartoszmilewski.com/feed/
+**** https://bcantrill.dtrace.org/index.xml
 **** Game                                                       :game:dev:
 ***** https://caseymuratori.com/blog_atom.rss
 **** GPU                                                             :gpu:
