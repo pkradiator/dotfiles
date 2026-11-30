@@ -41,6 +41,7 @@
 **** https://wentao.site/posts/index.xml
 **** https://ykiko.me/en/index.xml                                   :cpp:
 **** https://danluu.com/atom.xml
+**** https://bartoszmilewski.com/feed/
 **** Game                                                       :game:dev:
 ***** https://caseymuratori.com/blog_atom.rss
 **** GPU                                                             :gpu:
