@@ -51,7 +51,6 @@
   :config
   (which-key-mode))
 
-;; On Mac keyboard Command -> Meta
 (setq mac-command-modifier 'meta)
 ;;(setq mac-option-modifier 'control)
 
@@ -652,7 +651,7 @@
 (setq source-directory (expand-file-name "~/kp7/emacs/"))
 (setq find-function-C-source-directory (expand-file-name "~/kp7/emacs/src/"))
 
-(set-face-attribute 'default nil :family "Courier New" :height 120 :weight 'normal :width 'normal)
+;;(set-face-attribute 'default nil :family "Courier New" :height 120 :weight 'normal :width 'normal)
 
 (use-package erc
   :ensure nil
@@ -725,7 +724,8 @@
       (apply orig-fun args)))
 
   (advice-add 'project-find-regexp :around
-              #'project-find-regexp-with-unique-buffer))
+              #'project-find-regexp-with-unique-buffer)
+  (add-to-list 'project-switch-commands '(project-dired "Dired") t))
 
 (put 'narrow-to-region 'disabled nil)
 
